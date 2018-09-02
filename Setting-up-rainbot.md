@@ -1,11 +1,13 @@
 When the bot is in the server, you'd need to set it up first. Below are the commands that should be done in order to setup the bot correctly:
 
 # Permission levels
-These are levels assigned to roles which can allow/deny them to use certain commands. This is a general overview of which commands required which permission level:
+These are levels assigned to roles which can allow/deny them to use certain commands.
 
-Bypass auto moderation - 5
-Mod commands (kick, ban, mute...) - 6
-Setup commands (setlog, setpermlevel...) - 10
+This is a general overview of which commands required which permission level:
+
+5 - Bypass auto moderation    
+6 - Mod commands (kick, ban, mute...)    
+10 - Setup commands (setlog, setpermlevel...)    
 
 Server owners are always on level 15.
 
