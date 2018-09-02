@@ -81,6 +81,6 @@ The `new time offset` argument has to be an integer greater than -12 and lower t
 # View your configuration
 Permission level required: 6
 
-`!!checksetup` 
+`!!viewconfig` 
 
 rainbot would reply with a [JSON](https://www.json.org/) configuration of your current configuration.
