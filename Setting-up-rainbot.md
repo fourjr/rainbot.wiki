@@ -72,12 +72,15 @@ Permission level required: 7
 # Time offset
 When rainbot logs anything, it uses UTC time. If you wish for the time to be `UTC+5` for example, you'd have to set the time offset to 5.
 
+Permission level required: 10
+
 `!setoffset <new time offset>`
 
 The `new time offset` argument has to be an integer greater than -12 and lower than 14.
 
 # View your configuration
 Permission level required: 6
+
 `!!checksetup` 
 
 rainbot would reply with a [JSON](https://www.json.org/) configuration of your current configuration.
