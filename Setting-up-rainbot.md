@@ -1,0 +1,69 @@
+When the bot is in the server, you'd need to set it up first. Below are the commands that should be done in order to setup the bot correctly:
+
+# Permission levels
+These are levels assigned to roles which can allow/deny them to use certain commands. This is a general overview of which commands required which permission level:
+
+Bypass auto moderation - 5
+Mod commands (kick, ban, mute...) - 6
+Setup commands (setlog, setpermlevel...) - 10
+
+Server owners are always on level 15.
+
+The first usage of this command has to be done by the server owner as the permission level required for this command is 10.     
+`!!setpermlevel <perm_level> <role>`
+
+The `perm_level` argument has to be an integer greater than 0.    
+The `role` argument can contain a role name, role ID, or role mention.
+
+# Prefix
+rainbot has a customisable prefix. 
+
+Permission level required: 10
+
+`!!setprefix <new prefix>`
+
+In the rest of the documentation, the prefix is `!!`, replace it with your custom prefix.
+
+# Logging
+rainbot logs all moderation activity, and auto moderations.
+
+Permission level required: 10
+
+Different types of logs: `message_delete`, `message_edit`, `member_join`, `member_remove`, `member_mute`, `member_unmute`, `vc_state_change`
+
+`!!setlog <log_name> <channel>`
+
+The `log_name` argument has to be one of the valid types of logs listed above.    
+The `channel` argument can contain a channel name, channel ID, or channel mention.
+
+# Auto moderation (Detection)
+rainbot has various auto moderation methods, specifically, word filters, anti discord invites, limit of @user mentions/message, spam detection (x messages/5 seconds).
+
+Permission level required: 10
+
+`!!setdetection <type> <value>`
+Type has to be either `block_invite`, `mention_limit`, or `spam_detection`.
+
+To enable/disable `block_invite`, do `!setdetection block_invite true` or `!setdetection block_invite false`.    
+To set a maximum of 10 mentions (unique, non-bot), do `!setdetection mention_limit 10`.
+To set a limit of 10 messages per 5 seconds, do `!setdetection spam_detection 10`.
+
+### Word filters
+Permission level required: 7
+
+`!!filter add <word>`
+`!!filter remove <word>`
+`!!filter list`
+
+# Time offset
+When rainbot logs anything, it uses UTC time. If you wish for the time to be `UTC+5` for example, you'd have to set the time offset to 5.
+
+`!setoffset <new time offset>`
+
+The `new time offset` argument has to be an integer greater than -12 and lower than 14.
+
+# View your configuration
+Permission level required: 6
+`!!checksetup` 
+
+rainbot would reply with a [JSON](https://www.json.org/) configuration of your current configuration.
