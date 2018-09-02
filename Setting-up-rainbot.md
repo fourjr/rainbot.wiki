@@ -15,6 +15,17 @@ The first usage of this command has to be done by the server owner as the permis
 The `perm_level` argument has to be an integer greater than 0.    
 The `role` argument can contain a role name, role ID, or role mention.
 
+### Suggested permission level
+By default, all users are on 0.    
+5 - **VIPs** (from 5 onwards, users bypass auto moderation)    
+6 - **Trainee Moderators** (6 vs 7, unable to kick/ban users)    
+7 - **Temporary moderators** (7 vs 8, unable to add/remove filters)    
+8 - **Moderators** (8 vs 10, unable to use most setup commands)    
+10 - **Admins** (There are no differences between 10 and 15)    
+15 - **Server Owner** (default, cannot be changed)
+
+Moderators cannot take any mod action against users of equal or higher permission level. 
+
 # Prefix
 rainbot has a customisable prefix. 
 
