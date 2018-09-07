@@ -24,8 +24,8 @@ By default, all users are on 0.
 6 - **Trainee Moderators** (6 vs 7, unable to kick/ban users)    
 7 - **Temporary moderators** (7 vs 8, unable to add/remove filters)    
 8 - **Moderators** (8 vs 10, unable to use most setup commands)    
-10 - **Admins** (There are no differences between 10 and 15)    
-15 - **Server Owner** (default, cannot be changed)
+10 - **Admins** without server permission (There are no differences between 10 and 15)    
+15 - **Administrators (server permission)** (default, cannot be changed)
 
 Moderators cannot take any mod action against users of equal or higher permission level. 
 
