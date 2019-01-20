@@ -20,5 +20,6 @@ DM 4JR#4895 on Discord, and send the following:
 - Server Invite (permanent)
 - Server Member Count
 - Server Description
+- Why do you want rainbot and how would it benefit your server? 
 
 and wait! I'll reply in a bit and possibly head over to your server to check it out.
