@@ -6,8 +6,9 @@ These are levels assigned to roles which can allow/deny them to use certain comm
 This is a general overview of which commands required which permission level:
 
 5 - Bypass auto moderation    
-6 - Mod commands (mute, unmute)    
+6 - Mod commands (mute, unmute) and view giveaway stats    
 7 - More mod commands (kick, ban)
+8 - Setup giveaways    
 10 - Setup commands (setlog, setpermlevel...)    
 
 Server administrators are always on level 15.
