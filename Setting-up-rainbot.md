@@ -5,8 +5,9 @@ These are levels assigned to roles which can allow/deny them to use certain comm
 
 This is a general overview of which commands required which permission level:
 
+0 - General commands (mylevel, selfmute)
 5 - Bypass auto moderation    
-6 - Mod commands (mute, unmute) and view giveaway stats    
+6 - Mod commands (mute, unmute, lockdown) and view giveaway stats    
 7 - More mod commands (kick, ban)
 8 - Setup giveaways    
 10 - Setup commands (setlog, setpermlevel...)    
@@ -57,11 +58,12 @@ rainbot has various auto moderation methods, specifically, word filters, anti di
 Permission level required: 10
 
 `!!setdetection <type> <value>`
-Type has to be either `block_invite`, `mention_limit`, or `spam_detection`.
+Type has to be either `block_invite`, `mention_limit`, `spam_detection` or `repetitive_message `.
 
-To enable/disable `block_invite`, do `!setdetection block_invite true` or `!setdetection block_invite false`.    
-To set a maximum of 10 mentions (unique, non-bot), do `!setdetection mention_limit 10`.
-To set a limit of 10 messages per 5 seconds, do `!setdetection spam_detection 10`.
+To enable/disable `block_invite`, do `!!setdetection block_invite true` or `!setdetection block_invite false`.    
+To set a maximum of 10 mentions (unique, non-bot), do `!!setdetection mention_limit 10`.    
+To set a limit of 10 messages per 5 seconds, do `!!setdetection spam_detection 10`.
+To set a limit of 35 identical messages per 60 seconds, do `!!setdetection repetitive_message 35`
 
 ### Word filters
 Permission level required: 7
