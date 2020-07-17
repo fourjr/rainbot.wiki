@@ -1,3 +1,3 @@
 # Quick Information
 
-Invite rainbot! <https://discord.com/oauth2/authorize?client_id=372748944448552961&scope=bot&permissions=403040342>
+Invite rainbot! <https://discord.com/oauth2/authorize?client_id=372748944448552961&scope=bot&permissions=2013621494>
