@@ -1,8 +1,8 @@
 # What is rainbot?
 
-rainbot is an invite-only discord bot made by 4JR. It features moderation commands and features. It is made from the ground up with a "mod commands only" idea. As such, the only command that is available to a normal member is `mylevel` and `about`.
+rainbot is a moderation bot that has robust automod and logging features.
 
-rainbot is extremely customisable and is constantly WIP. To suggest features, DM 4JR#4895 on discord.
+Invite: <https://discord.com/oauth2/authorize?client_id=372748944448552961&scope=bot&permissions=403040342>
 
 # Features
 1. Custom Commands
@@ -12,14 +12,3 @@ rainbot is extremely customisable and is constantly WIP. To suggest features, DM
 5. Permission levels
 6. User info/Server info commands (user, server)
 7. And much more to come!
-
-# Applying for rainbot
-
-DM 4JR#4895 on Discord, and send the following:
-
-- Server Invite (permanent)
-- Server Member Count
-- Server Description
-- Why do you want rainbot and how would it benefit your server? 
-
-and wait! I'll reply in a bit and possibly head over to your server to check it out.
