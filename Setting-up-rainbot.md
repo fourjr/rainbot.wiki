@@ -1,3 +1,5 @@
+Support Server: <https://discord.gg/eXrDpGS>
+
 When the bot is in the server, you'd need to set it up first. Below are the commands that should be done in order to setup the bot correctly:
 
 # Permission levels
