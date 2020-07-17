@@ -1,3 +1,3 @@
 # Quick Information
 
-Apply for rainbot: DM 4JR#4895 on discord with your server invite, member count and description!
+Invite rainbot! <https://discord.com/oauth2/authorize?client_id=372748944448552961&scope=bot&permissions=403040342>
