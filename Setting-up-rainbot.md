@@ -1,5 +1,7 @@
 Support Server: <https://discord.gg/eXrDpGS>
 
+> Manage Server/Administrator is required for initial setup
+
 When the bot is in the server, you'd need to set it up first. Below are the commands that should be done in order to setup the bot correctly:
 
 # Permission levels
