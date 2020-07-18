@@ -18,7 +18,9 @@ This is a general overview of which commands required which permission level:
 
 Server administrators are always on level 15.
 
-The first usage of this command has to be done by the server owner as the permission level required for this command is 10.     
+Manage Server permissions are always on level 10.
+
+The first usage of this command has to be done by users with the Manage Server/Administrator permission as the permission level required for this command is 10.     
 `!!setpermlevel <perm_level> <role>`
 
 The `perm_level` argument has to be an integer greater than 0.    
