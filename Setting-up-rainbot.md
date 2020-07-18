@@ -11,8 +11,8 @@ This is a general overview of which commands required which permission level:
 
 0 - General commands (mylevel, ping)
 5 - Bypass auto moderation    
-6 - Mod commands (mute, unmute, lockdown) and view giveaway stats    
-7 - More mod commands (kick, ban)
+6 - Mod commands (mute, unmute, warn, lockdown) and view giveaway stats    
+7 - More mod commands (kick, ban)    
 8 - Setup giveaways    
 10 - Setup commands (setlog, setpermlevel...)    
 
