@@ -9,7 +9,7 @@ These are levels assigned to roles which can allow/deny them to use certain comm
 
 This is a general overview of which commands required which permission level:
 
-0 - General commands (mylevel, selfmute)
+0 - General commands (mylevel, ping)
 5 - Bypass auto moderation    
 6 - Mod commands (mute, unmute, lockdown) and view giveaway stats    
 7 - More mod commands (kick, ban)
@@ -72,9 +72,28 @@ To set a limit of 35 identical messages per 60 seconds, do `!!setdetection repet
 ### Word filters
 Permission level required: 7
 
-`!!filter add <word>`
-`!!filter remove <word>`
-`!!filter list`
+`!!filter add <word>`    
+`!!filter remove <word>`    
+`!!filter list` 
+
+# Warnings
+Permission level required: 6
+
+`!!warn add <user> <reason>`    
+`!!warn list <user>`    
+`!!warn remove <index>`
+
+### Set Warn Punishment
+Permission level required: 10
+
+When automoderation is activated, warnings are applied to users who flout the settings.
+
+The bot can be setup to (for example) kick users on their 3rd warning.    
+`!!setwarnpunishment 3 kick`
+
+It is highly encouraged to add a final "ban" condition.
+
+`!!setwarnpunishment <limit> [punishment=kick/ban/none]`
 
 # Time offset
 When rainbot logs anything, it uses UTC time. If you wish for the time to be `UTC+5` for example, you'd have to set the time offset to 5.
@@ -90,4 +109,14 @@ Permission level required: 6
 
 `!!viewconfig` 
 
-rainbot would reply with a [JSON](https://www.json.org/) configuration of your current configuration.
+rainbot would reply with a [JSON](https://www.json.org/) configuration of your current configuration which you can import using `!!importjson <url>`.
+
+# Giveaways
+Permission level required: 10
+
+`!!setgiveaway <emoji> <channel> [role=@everyone, @here, none]`
+
+`!!giveaway create <endtime> <winners> <description>` [Permission level: 8]    
+`!!giveaway edit` [Permission level: 8]    
+`!!giveaway reroll` [Permission level: 8]    
+`!!giveaway stats` [Permission level: 6]
