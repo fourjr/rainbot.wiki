@@ -1,8 +1,8 @@
 Permission level required: 6
 
 # Commands
-`tag create <name> <value>`
-`tag remove <name>`
+`tag create <name> <value>`     
+`tag remove <name>`    
 `tag list`
 
 # Variables
