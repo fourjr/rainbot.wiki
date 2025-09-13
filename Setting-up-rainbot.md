@@ -1,4 +1,4 @@
-Support Server: <https://discord.gg/eXrDpGS>
+Support Server: <https://discord.com/invite/cnUpwrnpYb>
 
 > Manage Server/Administrator is required for initial setup
 
